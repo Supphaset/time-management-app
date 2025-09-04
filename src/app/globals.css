@@ -1,0 +1,185 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+:root {
+  /* Terminal Theme Colors */
+  --black: #020202;
+  --black-100: #010101;
+  --black-200: #010101;
+  --black-300: #020202;
+  --black-400: #020202;
+  --black-500: #020202;
+  --black-600: #353535;
+  --black-700: #686868;
+  --black-800: #9a9a9a;
+  --black-900: #cdcdcd;
+  
+  --dark-green: #0d2818;
+  --dark-green-100: #020805;
+  --dark-green-200: #050f09;
+  --dark-green-300: #07170e;
+  --dark-green-400: #0a1f12;
+  --dark-green-500: #0d2818;
+  --dark-green-600: #236c40;
+  --dark-green-700: #39b169;
+  --dark-green-800: #74d29a;
+  --dark-green-900: #bae9cc;
+  
+  --pakistan-green: #04471c;
+  --pakistan-green-100: #010e06;
+  --pakistan-green-200: #021d0b;
+  --pakistan-green-300: #032b11;
+  --pakistan-green-400: #033a16;
+  --pakistan-green-500: #04471c;
+  --pakistan-green-600: #099a3c;
+  --pakistan-green-700: #0eec5c;
+  --pakistan-green-800: #5bf591;
+  --pakistan-green-900: #adfac8;
+  
+  --sea-green: #058c42;
+  --sea-green-100: #011c0d;
+  --sea-green-200: #02371a;
+  --sea-green-300: #035327;
+  --sea-green-400: #046e34;
+  --sea-green-500: #058c42;
+  --sea-green-600: #08d162;
+  --sea-green-700: #2af787;
+  --sea-green-800: #71faaf;
+  --sea-green-900: #b8fcd7;
+  
+  --malachite: #16db65;
+  --malachite-100: #042c14;
+  --malachite-200: #095728;
+  --malachite-300: #0d833c;
+  --malachite-400: #11af50;
+  --malachite-500: #16db65;
+  --malachite-600: #3aec81;
+  --malachite-700: #6bf0a1;
+  --malachite-800: #9df5c0;
+  --malachite-900: #cefae0;
+  
+  /* Terminal UI Tokens */
+  --terminal-bg: var(--black);
+  --terminal-text: var(--malachite);
+  --terminal-accent: var(--sea-green);
+  --terminal-muted: var(--black-700);
+  --terminal-border: var(--dark-green);
+  --terminal-success: var(--malachite);
+  --terminal-warning: #f59e0b;
+  --terminal-error: #ef4444;
+}
+
+@theme inline {
+  /* Terminal Color Palette */
+  --color-black: #020202;
+  --color-black-100: #010101;
+  --color-black-200: #010101;
+  --color-black-300: #020202;
+  --color-black-400: #020202;
+  --color-black-500: #020202;
+  --color-black-600: #353535;
+  --color-black-700: #686868;
+  --color-black-800: #9a9a9a;
+  --color-black-900: #cdcdcd;
+  
+  --color-dark-green: #0d2818;
+  --color-dark-green-100: #020805;
+  --color-dark-green-200: #050f09;
+  --color-dark-green-300: #07170e;
+  --color-dark-green-400: #0a1f12;
+  --color-dark-green-500: #0d2818;
+  --color-dark-green-600: #236c40;
+  --color-dark-green-700: #39b169;
+  --color-dark-green-800: #74d29a;
+  --color-dark-green-900: #bae9cc;
+  
+  --color-pakistan-green: #04471c;
+  --color-pakistan-green-100: #010e06;
+  --color-pakistan-green-200: #021d0b;
+  --color-pakistan-green-300: #032b11;
+  --color-pakistan-green-400: #033a16;
+  --color-pakistan-green-500: #04471c;
+  --color-pakistan-green-600: #099a3c;
+  --color-pakistan-green-700: #0eec5c;
+  --color-pakistan-green-800: #5bf591;
+  --color-pakistan-green-900: #adfac8;
+  
+  --color-sea-green: #058c42;
+  --color-sea-green-100: #011c0d;
+  --color-sea-green-200: #02371a;
+  --color-sea-green-300: #035327;
+  --color-sea-green-400: #046e34;
+  --color-sea-green-500: #058c42;
+  --color-sea-green-600: #08d162;
+  --color-sea-green-700: #2af787;
+  --color-sea-green-800: #71faaf;
+  --color-sea-green-900: #b8fcd7;
+  
+  --color-malachite: #16db65;
+  --color-malachite-100: #042c14;
+  --color-malachite-200: #095728;
+  --color-malachite-300: #0d833c;
+  --color-malachite-400: #11af50;
+  --color-malachite-500: #16db65;
+  --color-malachite-600: #3aec81;
+  --color-malachite-700: #6bf0a1;
+  --color-malachite-800: #9df5c0;
+  --color-malachite-900: #cefae0;
+  
+  /* Terminal UI Semantic Colors */
+  --color-background: var(--terminal-bg);
+  --color-foreground: var(--terminal-text);
+  --color-primary: var(--terminal-accent);
+  --color-secondary: var(--dark-green);
+  --color-accent: var(--malachite);
+  --color-muted: var(--terminal-muted);
+  --color-border: var(--terminal-border);
+  
+  /* Typography */
+  --font-mono: 'JetBrains Mono', 'Fira Code', Monaco, 'Courier New', monospace;
+  --font-sans: 'JetBrains Mono', 'Fira Code', Monaco, 'Courier New', monospace;
+}
+
+body {
+  background: var(--terminal-bg);
+  color: var(--terminal-text);
+  font-family: var(--font-mono);
+  font-feature-settings: 'liga' 1, 'calt' 1;
+}
+
+/* Terminal-specific styling */
+* {
+  font-family: var(--font-mono);
+}
+
+/* Terminal text effects */
+.terminal-glow {
+  text-shadow: 0 0 10px var(--terminal-accent);
+}
+
+.terminal-border {
+  border: 1px solid var(--terminal-border);
+}
+
+.terminal-focus {
+  border-color: var(--terminal-accent);
+  box-shadow: 0 0 0 2px rgba(22, 219, 101, 0.2);
+}
+
+/* Custom scrollbar for terminal feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--terminal-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--terminal-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--terminal-accent);
+}
