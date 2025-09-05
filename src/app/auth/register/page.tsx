@@ -41,7 +41,7 @@ export default function RegisterPage() {
       } else {
         setError(data.error || 'Registration failed');
       }
-    } catch (error) {
+    } catch (err) {
       setError('An error occurred during registration');
     } finally {
       setIsLoading(false);
