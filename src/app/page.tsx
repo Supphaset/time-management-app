@@ -85,12 +85,18 @@ export default function Home() {
 
             <div className="mt-6 pt-4 border-t border-terminal-border">
               <div className="flex flex-col sm:flex-row gap-4">
-                <button className="terminal-border px-4 py-2 rounded bg-sea-green text-black hover:bg-malachite transition-colors font-semibold">
+                <a 
+                  href="/auth/register"
+                  className="terminal-border px-4 py-2 rounded bg-sea-green text-black hover:bg-malachite transition-colors font-semibold text-center inline-block"
+                >
                   INITIALIZE SYSTEM
-                </button>
-                <button className="terminal-border px-4 py-2 rounded bg-transparent text-malachite hover:bg-dark-green transition-colors">
+                </a>
+                <a 
+                  href="/auth/login"
+                  className="terminal-border px-4 py-2 rounded bg-transparent text-malachite hover:bg-dark-green transition-colors text-center inline-block"
+                >
                   VIEW DOCUMENTATION
-                </button>
+                </a>
               </div>
             </div>
 
